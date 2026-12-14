@@ -105,6 +105,8 @@ seed-config*.json
 # Uncompressed DC GeoJSON extracted from the committed .zip files (exceeds GitHub's 100 MB limit)
 /examples/data/dc/Building_Footprints.geojson
 /examples/data/dc/Unique_Building_Identifier.geojson
+# Local upload progress (receipt) for resuming the DC meter upload; not data
+/examples/data/dc/upload_receipts/
 
 # Generated artifacts from running example/output scripts
 # (scripts themselves stay tracked; their generated data/images/pdfs do not)

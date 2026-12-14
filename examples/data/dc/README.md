@@ -5,8 +5,8 @@ The DC data upload is driven by `examples/upload_dc_data.ipynb`.
   `block_summaries.xlsx`) are kept here as the source for the preprocessing scripts.
 - `mappings-*.csv` in this folder map source columns to SEED fields.
 - `to_upload/` holds the preprocessed inputs the notebook reads: yearly
-  `dc_data_no_meters_<year>.xlsx` files, `dc_meters_data_*.json` with
-  `dc_meters_receipt.json`, `ASHRAEClimateZones_eGridSubregion.csv`,
+  `dc_data_no_meters_<year>.xlsx` files, `dc_meters_data_*.json`,
+  `ASHRAEClimateZones_eGridSubregion.csv`,
   `swap_lat_long.csv`, and `block_extents_ubid_subselection.geojson`
   (uploaded manually, see the notebook).
 - The uncompressed `Building_Footprints.geojson` (127 MB) and `Unique_Building_Identifier.geojson`
