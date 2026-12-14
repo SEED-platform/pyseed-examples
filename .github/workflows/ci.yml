@@ -25,5 +25,8 @@ jobs:
       - name: Sync dependencies
         run: uv sync --frozen --all-groups
 
+      - name: Extract DC Unique Building Identifier GeoJSON
+        run: unzip -o examples/data/dc/Unique_Building_Identifier.geojson.zip -d examples/data/dc
+
       - name: Run tests
         run: uv run python -m pytest tests -q
