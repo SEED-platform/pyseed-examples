@@ -1,0 +1,4 @@
+Raw Columns,units,SEED Table,SEED Columns
+PM Property ID,,PropertyState,pm_property_id
+Latitude,,PropertyState,latitude
+Longitude,,PropertyState,longitude

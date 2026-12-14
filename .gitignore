@@ -11,6 +11,8 @@ __pycache__/
 
 # to_upload files that are dynamically generated
 examples/data/public_disclosure/to_upload
+# DC to_upload files contain non-public building data and must not be committed
+examples/data/dc/to_upload
 
 # C extensions
 *.so
