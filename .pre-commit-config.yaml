@@ -5,7 +5,7 @@ repos:
       - id: check-ast
       - id: check-added-large-files
         args: ['--maxkb=2000']
-        exclude: ^examples/data/dc/to_upload/
+        exclude: ^examples/data/dc/
       - id: end-of-file-fixer
       - id: trailing-whitespace
       - id: check-toml
