@@ -102,6 +102,10 @@ salesforce-config*.json
 seed-config*.json
 !seed-config-example.json
 
+# Uncompressed DC GeoJSON extracted from the committed .zip files (exceeds GitHub's 100 MB limit)
+/examples/data/dc/Building_Footprints.geojson
+/examples/data/dc/Unique_Building_Identifier.geojson
+
 # Generated artifacts from running example/output scripts
 # (scripts themselves stay tracked; their generated data/images/pdfs do not)
 /outputs/
