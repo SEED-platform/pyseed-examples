@@ -1,0 +1,85 @@
+Year,BuildingArea,ComplianceType,BuildingCountInCompliance
+2015,All,Complied,72
+2015,All,Did Not Comply,16
+2015,All,Exempt,11
+2016,All,Complied,72
+2016,All,Did Not Comply,18
+2016,All,Exempt,9
+2017,All,Complied,74
+2017,All,Did Not Comply,18
+2017,All,Exempt,8
+2018,All,Complied,71
+2018,All,Did Not Comply,23
+2018,All,Exempt,5
+2019,All,Complied,64
+2019,All,Did Not Comply,32
+2019,All,Exempt,4
+2020,All,Complied,68
+2020,All,Did Not Comply,28
+2020,All,Exempt,3
+2021,All,Complied,67
+2021,All,Did Not Comply,30
+2021,All,Exempt,3
+2015,>50K,Complied,80
+2015,>50K,Did Not Comply,11
+2015,>50K,Exempt,9
+2016,>50K,Complied,80
+2016,>50K,Did Not Comply,11
+2016,>50K,Exempt,9
+2017,>50K,Complied,82
+2017,>50K,Did Not Comply,11
+2017,>50K,Exempt,6
+2018,>50K,Complied,82
+2018,>50K,Did Not Comply,15
+2018,>50K,Exempt,3
+2019,>50K,Complied,74
+2019,>50K,Did Not Comply,23
+2019,>50K,Exempt,2
+2020,>50K,Complied,73
+2020,>50K,Did Not Comply,24
+2020,>50K,Exempt,3
+2021,>50K,Complied,71
+2021,>50K,Did Not Comply,27
+2021,>50K,Exempt,2
+2015,25-50K,Complied,75
+2015,25-50K,Did Not Comply,16
+2015,25-50K,Exempt,9
+2016,25-50K,Complied,74
+2016,25-50K,Did Not Comply,18
+2016,25-50K,Exempt,7
+2017,25-50K,Complied,76
+2017,25-50K,Did Not Comply,18
+2017,25-50K,Exempt,6
+2018,25-50K,Complied,72
+2018,25-50K,Did Not Comply,25
+2018,25-50K,Exempt,3
+2019,25-50K,Complied,62
+2019,25-50K,Did Not Comply,35
+2019,25-50K,Exempt,3
+2020,25-50K,Complied,64
+2020,25-50K,Did Not Comply,33
+2020,25-50K,Exempt,3
+2021,25-50K,Complied,63
+2021,25-50K,Did Not Comply,34
+2021,25-50K,Exempt,3
+2015,10-25K,Complied,64
+2015,10-25K,Did Not Comply,25
+2015,10-25K,Exempt,11
+2016,10-25K,Complied,64
+2016,10-25K,Did Not Comply,27
+2016,10-25K,Exempt,9
+2017,10-25K,Complied,67
+2017,10-25K,Did Not Comply,25
+2017,10-25K,Exempt,8
+2018,10-25K,Complied,64
+2018,10-25K,Did Not Comply,29
+2018,10-25K,Exempt,7
+2019,10-25K,Complied,57
+2019,10-25K,Did Not Comply,39
+2019,10-25K,Exempt,4
+2020,10-25K,Complied,60
+2020,10-25K,Did Not Comply,35
+2020,10-25K,Exempt,5
+2021,10-25K,Complied,57
+2021,10-25K,Did Not Comply,39
+2021,10-25K,Exempt,4

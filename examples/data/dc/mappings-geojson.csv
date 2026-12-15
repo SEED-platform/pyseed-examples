@@ -1,0 +1,34 @@
+Raw Columns,units,SEED Table,SEED Columns
+Footprint Area,,PropertyState,Footprint Area
+Area New,,PropertyState,geojson_Area_New_not_used
+Captureaction,,PropertyState,geojson_Captureaction
+Captureyear,,PropertyState,geojson_Captureyear
+Centroidx,,PropertyState,geojson_Centroidx
+Centroidy,,PropertyState,geojson_Centroidy
+Condo Regime,,PropertyState,geojson_CondoRegime
+Created,,PropertyState,geojson_Created
+Creator,,PropertyState,geojson_Creator
+Description,,PropertyState,geojson_Description
+Edited,,PropertyState,geojson_Edited
+Editor,,PropertyState,geojson_Editor
+Gis Id,,PropertyState,geojson_GisId
+Link Type,,PropertyState,geojson_LinkType
+Link Type Description,,PropertyState,geojson_LinkTypeDescription
+Lot,,PropertyState,geojson_Lot
+Maxlat,,PropertyState,geojson_Maxlat
+Maxlong,,PropertyState,geojson_Maxlong
+Minlat,,PropertyState,geojson_Minlat
+Minlong,,PropertyState,geojson_Minlong
+Nssl,,PropertyState,geojson_Nssl
+Nubid,,PropertyState,geojson_Nubid
+Objectid,,PropertyState,geojson_Objectid
+Par,,PropertyState,geojson_Par
+Res,,PropertyState,geojson_Res
+Shapearea,,PropertyState,geojson_Shapearea_not_used
+Shapelen,,PropertyState,geojson_Shapelen
+Square,,PropertyState,geojson_Square
+Ssl,,PropertyState,geojson_SSLs
+Suffix,,PropertyState,geojson_Suffix
+Pm Property Id,,PropertyState,pm_property_id
+property_footprint,,PropertyState,property_footprint
+Ubid,,PropertyState,ubid

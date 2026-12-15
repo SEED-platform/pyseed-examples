@@ -1,0 +1,4 @@
+Raw Columns,units,SEED Table,SEED Columns
+PM Property ID,kwh/ft**2,PropertyState,pm_property_id
+ASHRAE Climate Zone,,PropertyState,ASHRAE Climate Zone
+eGRID Subregion Code,,PropertyState,egrid_subregion_code
