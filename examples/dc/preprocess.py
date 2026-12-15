@@ -1,4 +1,7 @@
-"""Regenerate the DC files in ``examples/data/dc/to_upload`` from the raw DC open data exports.
+"""Generate the DC files in ``examples/data/dc/to_upload`` from the raw DC open data exports.
+
+``to_upload`` is git-ignored and not committed. Inputs that cannot be generated live in
+``examples/data/dc/to_upload_static``.
 
 Run from the repository root:
 
@@ -361,7 +364,7 @@ def build_block_extents(ubid_file, df_all, out_file):
 
 
 def generate(data_dir=DATA_DIR, out_dir=TO_UPLOAD_DIR, input_year=DEFAULT_INPUT_YEAR):
-    """Regenerate every file in ``to_upload`` that is derived from the DC exports."""
+    """Generate every file in ``to_upload`` that is derived from the DC exports."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 

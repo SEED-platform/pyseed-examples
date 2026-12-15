@@ -5,13 +5,15 @@ The DC data upload is driven by `examples/upload_dc_data.ipynb`, which calls the
   `Building_Footprints.geojson.zip`, `output_metric_definitions.pdf`, `sf-compliance-rate.csv`,
   `block_summaries.xlsx`) are kept here as the source for the preprocessing scripts.
 - `mappings-*.csv` in this folder map source columns to SEED fields.
-- `to_upload/` holds the preprocessed inputs the notebook reads: yearly
-  `dc_data_no_meters_<year>.xlsx` files, `dc_meters_data_*.json`,
-  `ASHRAEClimateZones_eGridSubregion.csv`,
-  `swap_lat_long.csv`, and `block_extents_ubid_subselection.geojson`
-  (uploaded manually, see the notebook).
-- Regenerate `to_upload/` from the raw downloads with `uv run --project . python -m examples.dc.preprocess`.
-  `tests/test_dc_preprocess.py` checks that the regenerated files match the committed ones.
+- `to_upload/` is **generated and git-ignored**. It holds the inputs the notebook reads: yearly
+  `dc_data_no_meters_<year>.xlsx` files, `dc_meters_data_*.json`, and
+  `block_extents_ubid_subselection.geojson` (uploaded manually, see the notebook). SEED cannot
+  ignore columns on upload, break cycles out of a column (e.g., year 2020, 2021, 2022), or take
+  meter files without preprocessing, so these files are built from the raw downloads.
+  Generate it with `uv run --project . python -m examples.dc.preprocess`. The block extents
+  file needs the extracted `Unique_Building_Identifier.geojson` (see below) and is skipped without it.
+- `to_upload_static/` holds committed upload inputs that cannot be generated from the raw downloads:
+  `ASHRAEClimateZones_eGridSubregion.csv`, `swap_lat_long.csv`, and `block_1_ubid_subselection.geojson`.
 - Upload progress for meters is saved to `upload_receipts/dc_meters_receipt.json` (git-ignored).
   Delete it to re-upload all meters.
 - The uncompressed `Building_Footprints.geojson` (127 MB) and `Unique_Building_Identifier.geojson`
